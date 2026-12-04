@@ -113,3 +113,35 @@ talks over USB has not run anywhere.
 See LICENSE. `forth/testdata/ternary.fs` is a verbatim copy of PETREMANN's
 file, kept as test data under its own GNU GPL header. It is not built into
 any binary.
+
+## Dependency graph
+
+Made with [goda](https://github.com/loov/goda):
+
+```
+go run github.com/loov/goda@latest graph github.com/skycoin/skycoin-cx-forth/... | dot -Tsvg -o docs/skycoin-cx-forth-goda-graph.svg
+```
+
+![Dependency Graph](docs/skycoin-cx-forth-goda-graph.svg "github.com/skycoin/skycoin-cx-forth Dependency Graph")
+
+## Lines of code
+
+Made with [gocloc](https://github.com/hhatto/gocloc) (excludes `vendor/`, `node_modules/`, `.git/`):
+
+```
+gocloc --not-match-d='(vendor|node_modules|\.git)' .
+```
+
+```
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+Go                              53            582            830           6731
+Markdown                         2             32              0            112
+Bourne Shell                     3              9             19            104
+HTML                             1              4              0             57
+Plain Text                       1              0              0             15
+-------------------------------------------------------------------------------
+TOTAL                           60            627            849           7019
+-------------------------------------------------------------------------------
+```
